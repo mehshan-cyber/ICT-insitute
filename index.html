@@ -1,0 +1,609 @@
+<!DOCTYPE html><html lang="en"><head><script src="js/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> ICT | Institute of Computer Technology</title>
+ <link rel="icon" href="8913961.png" type="image/x-icon">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#166534',
+secondary: '#000000'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="css/remixicon.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"/>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+@keyframes float {
+0%, 100% { transform: translateY(0px) rotateY(0deg); }
+50% { transform: translateY(-20px) rotateY(180deg); }
+}
+@keyframes pulse3d {
+0%, 100% { transform: scale(1) rotateX(0deg); }
+50% { transform: scale(1.05) rotateX(10deg); }
+}
+@keyframes slideInLeft {
+0% { opacity: 0; transform: translateX(-100px) rotateY(-30deg); }
+100% { opacity: 1; transform: translateX(0) rotateY(0deg); }
+}
+@keyframes slideInRight {
+0% { opacity: 0; transform: translateX(100px) rotateY(30deg); }
+100% { opacity: 1; transform: translateX(0) rotateY(0deg); }
+}
+@keyframes slideInUp {
+0% { opacity: 0; transform: translateY(50px) rotateX(-20deg); }
+100% { opacity: 1; transform: translateY(0) rotateX(0deg); }
+}
+@keyframes rotate3d {
+0% { transform: rotateY(0deg) rotateX(0deg); }
+100% { transform: rotateY(360deg) rotateX(360deg); }
+}
+@keyframes bounce3d {
+0%, 20%, 50%, 80%, 100% { transform: translateY(0) rotateZ(0deg); }
+40% { transform: translateY(-30px) rotateZ(-5deg); }
+60% { transform: translateY(-15px) rotateZ(5deg); }
+}
+@keyframes cardHover {
+0% { transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateZ(0px); }
+100% { transform: perspective(1000px) rotateY(-5deg) rotateX(5deg) translateZ(20px); }
+}
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-pulse3d { animation: pulse3d 2s ease-in-out infinite; }
+.animate-slideInLeft { animation: slideInLeft 1s ease-out forwards; }
+.animate-slideInRight { animation: slideInRight 1s ease-out forwards; }
+.animate-slideInUp { animation: slideInUp 1s ease-out forwards; }
+.animate-rotate3d { animation: rotate3d 20s linear infinite; }
+.animate-bounce3d { animation: bounce3d 2s infinite; }
+.card-3d {
+transition: all 0.3s ease-in-out;
+transform-style: preserve-3d;
+}
+.card-3d:hover {
+animation: cardHover 0.3s ease-in-out forwards;
+}
+
+.hero-3d {
+perspective: 1000px;
+transform-style: preserve-3d;
+}
+.text-3d {
+text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+transform: translateZ(50px);
+}
+.icon-3d {
+transition: all 0.3s ease-in-out;
+transform-style: preserve-3d;
+}
+.icon-3d:hover {
+transform: rotateY(180deg) scale(1.1);
+}
+</style>
+</head>
+<body class="bg-secondary text-white bg-white">
+
+<nav class="nav">
+  <i class="uil uil-bars navOpenBtn"></i>
+
+  <a href="#" class="logo">ICT Institute</a>
+
+  <ul class="nav-links">
+    <i class="uil uil-times navCloseBtn"></i>
+    <li><a href="#">Home</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <i class="uil uil-search search-icon" id="searchIcon"></i>
+
+  <div class="search-box">
+    <i class="uil uil-search search-icon"></i>
+    <input type="text" placeholder="Search here..." />
+  </div>
+</nav>
+
+
+
+<script>
+const nav = document.querySelector(".nav"),
+  searchIcon = document.querySelector("#searchIcon"),
+  navOpenBtn = document.querySelector(".navOpenBtn"),
+  navCloseBtn = document.querySelector(".navCloseBtn");
+
+searchIcon.addEventListener("click", () => {
+  nav.classList.toggle("openSearch");
+  nav.classList.remove("openNav");
+});
+
+navOpenBtn.addEventListener("click", () => {
+  nav.classList.add("openNav");
+  nav.classList.remove("openSearch");
+});
+
+navCloseBtn.addEventListener("click", () => {
+  nav.classList.remove("openNav");
+});
+</script>
+
+
+
+
+<section class="relative bg-secondary min-h-screen flex items-center hero-3d" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20computer%20technology%20institute%20classroom%20with%20students%20learning%20programming%20and%20graphics%20design%2C%20dark%20green%20and%20black%20color%20scheme%2C%20futuristic%20tech%20environment%2C%20professional%20education%20setting%2C%20clean%20minimalist%20design%2C%20high-tech%20laboratory%20atmosphere&width=1920&height=1080&seq=hero1&orientation=landscape'); background-size: cover; background-position: center;">
+<div class="parallax-bg"></div>
+
+<div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl">
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-3d animate-slideInLeft">
+Master the Future of <span class="text-primary animate-bounce3d inline-block">Technology</span>
+</h1>
+<p class="text-lg sm:text-xl mb-8 text-gray-300 leading-relaxed animate-slideInLeft" style="animation-delay: 0.3s;">
+Join the Institute of Computer Technology and unlock your potential in Graphics Design, Web Development, Programming, and cutting-edge digital technologies. Shape your career with industry-leading education.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 animate-slideInLeft" style="animation-delay: 0.6s;">
+<button class="bg-primary hover:bg-green-700 text-white px-8 py-4 !rounded-button text-lg font-semibold transition-all duration-300 whitespace-nowrap transform hover:scale-105 hover:rotate-1">
+Explore Courses
+</button>
+<button class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-4 !rounded-button text-lg font-semibold transition-all duration-300 whitespace-nowrap transform hover:scale-105 hover:-rotate-1">
+Learn More
+</button>
+</div>
+</div>
+</div>
+<div class="absolute top-20 right-20 animate-float">
+<div class="w-32 h-32 bg-primary opacity-20 rounded-full animate-rotate3d"></div>
+</div>
+<div class="absolute bottom-20 left-20 animate-float" style="animation-delay: 2s;">
+<div class="w-24 h-24 bg-primary opacity-10 rounded-lg animate-rotate3d" style="animation-delay: 5s;"></div>
+</div>
+</section>
+<section id="courses" class="py-20 bg-gray-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl sm:text-4xl font-bold mb-4">Our <span class="text-primary">Courses</span></h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Discover comprehensive programs designed to prepare you for success in the digital world
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg hover:border-primary transition-all duration-300 group card-3d course-card" data-delay="0">
+<div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mb-6 group-hover:scale-110 transition-transform duration-300 icon-3d">
+<i class="ri-palette-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Graphics Design</h3>
+<p class="text-gray-400 mb-6">Master Adobe Creative Suite, UI/UX design principles, and visual communication techniques for digital media.</p>
+<button class="text-primary hover:text-green-400 font-semibold transition-colors duration-300">Learn More →</button>
+</div>
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg hover:border-primary transition-all duration-300 group card-3d course-card" data-delay="0.2">
+<div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mb-6 group-hover:scale-110 transition-transform duration-300 icon-3d">
+<i class="ri-code-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Web Development</h3>
+<p class="text-gray-400 mb-6">Build responsive websites using HTML, CSS, JavaScript, React, and modern web technologies.</p>
+<button class="text-primary hover:text-green-400 font-semibold transition-colors duration-300">Learn More →</button>
+</div>
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg hover:border-primary transition-all duration-300 group card-3d course-card" data-delay="0.4">
+<div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mb-6 group-hover:scale-110 transition-transform duration-300 icon-3d">
+<i class="ri-terminal-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Programming</h3>
+<p class="text-gray-400 mb-6">Learn Python, Java, C++, and software development fundamentals with hands-on projects.</p>
+<button class="text-primary hover:text-green-400 font-semibold transition-colors duration-300">Learn More →</button>
+</div>
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg hover:border-primary transition-all duration-300 group card-3d course-card" data-delay="0.6">
+<div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mb-6 group-hover:scale-110 transition-transform duration-300 icon-3d">
+<i class="ri-smartphone-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Mobile Development</h3>
+<p class="text-gray-400 mb-6">Create iOS and Android applications using React Native, Flutter, and native development tools.</p>
+<button class="text-primary hover:text-green-400 font-semibold transition-colors duration-300">Learn More →</button>
+</div>
+</div>
+</div>
+</section>
+<section id="about" class="py-20 bg-secondary">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-3xl sm:text-4xl font-bold mb-6">About <span class="text-primary">ICT Institute</span></h2>
+<p class="text-lg text-gray-300 mb-6 leading-relaxed">
+For over a decade, the Institute of Computer Technology has been at the forefront of digital education, preparing students for successful careers in the rapidly evolving tech industry.
+</p>
+<p class="text-lg text-gray-300 mb-8 leading-relaxed">
+Our comprehensive curriculum combines theoretical knowledge with practical experience, ensuring graduates are job-ready and equipped with the latest industry skills.
+</p>
+<div class="space-y-4">
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-4">
+<i class="ri-check-line ri-lg text-primary"></i>
+</div>
+<span class="text-gray-300">Industry-experienced faculty</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-4">
+<i class="ri-check-line ri-lg text-primary"></i>
+</div>
+<span class="text-gray-300">State-of-the-art computer labs</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-4">
+<i class="ri-check-line ri-lg text-primary"></i>
+</div>
+<span class="text-gray-300">100% job placement assistance</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-4">
+<i class="ri-check-line ri-lg text-primary"></i>
+</div>
+<span class="text-gray-300">Industry partnerships & internships</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="text-center bg-gray-900 p-8 rounded-lg border border-gray-800 card-3d stat-card" data-target="5000">
+<div class="text-4xl font-bold text-primary mb-2 counter">0+</div>
+<div class="text-gray-300">Graduates</div>
+</div>
+<div class="text-center bg-gray-900 p-8 rounded-lg border border-gray-800 card-3d stat-card" data-target="95">
+<div class="text-4xl font-bold text-primary mb-2 counter">0%</div>
+<div class="text-gray-300">Job Placement</div>
+</div>
+<div class="text-center bg-gray-900 p-8 rounded-lg border border-gray-800 card-3d stat-card" data-target="50">
+<div class="text-4xl font-bold text-primary mb-2 counter">0+</div>
+<div class="text-gray-300">Industry Partners</div>
+</div>
+<div class="text-center bg-gray-900 p-8 rounded-lg border border-gray-800 card-3d stat-card" data-target="12">
+<div class="text-4xl font-bold text-primary mb-2 counter">0+</div>
+<div class="text-gray-300">Years Experience</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl sm:text-4xl font-bold mb-4">Why Choose <span class="text-primary">ICT Institute</span></h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Experience the difference with our unique approach to technology education
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="text-center feature-card">
+<div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-6 animate-float icon-3d">
+<i class="ri-user-star-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Expert Faculty</h3>
+<p class="text-gray-400">Learn from industry professionals with years of real-world experience in technology and design.</p>
+</div>
+<div class="text-center feature-card" style="animation-delay: 0.3s;">
+<div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-6 animate-float icon-3d" style="animation-delay: 2s;">
+<i class="ri-computer-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Modern Labs</h3>
+<p class="text-gray-400">Access cutting-edge technology and software in our fully equipped computer laboratories.</p>
+</div>
+<div class="text-center feature-card" style="animation-delay: 0.6s;">
+<div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-6 animate-float icon-3d" style="animation-delay: 4s;">
+<i class="ri-briefcase-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-semibold mb-4 text-white">Career Support</h3>
+<p class="text-gray-400">Comprehensive job placement assistance and career guidance to launch your tech career.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl sm:text-4xl font-bold mb-4">Success <span class="text-primary">Stories</span></h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Hear from our graduates who are now thriving in the tech industry
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg card-3d testimonial-card" data-delay="0">
+<div class="flex items-center mb-6">
+<img src="https://readdy.ai/api/search-image?query=professional%20young%20woman%20software%20developer%20portrait%2C%20confident%20smile%2C%20modern%20office%20background%2C%20tech%20industry%20professional%2C%20clean%20corporate%20headshot%20style&width=80&height=80&seq=testimonial1&orientation=squarish" alt="Sarah Chen" class="w-16 h-16 rounded-full object-cover mr-4">
+<div>
+<h4 class="text-white font-semibold">Sarah Chen</h4>
+<p class="text-primary text-sm">UI/UX Designer at TechCorp</p>
+</div>
+</div>
+<p class="text-gray-300 italic mb-4">"The Graphics Design program at ICT Institute transformed my creative vision into professional skills. The hands-on projects and industry mentorship prepared me perfectly for my dream job."</p>
+<div class="flex text-primary">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+</div>
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg card-3d testimonial-card" data-delay="0.3">
+<div class="flex items-center mb-6">
+<img src="https://readdy.ai/api/search-image?query=professional%20young%20man%20web%20developer%20portrait%2C%20confident%20expression%2C%20modern%20tech%20office%20background%2C%20software%20engineer%20professional%20headshot&width=80&height=80&seq=testimonial2&orientation=squarish" alt="Marcus Rodriguez" class="w-16 h-16 rounded-full object-cover mr-4">
+<div>
+<h4 class="text-white font-semibold">Marcus Rodriguez</h4>
+<p class="text-primary text-sm">Full Stack Developer at InnovateLab</p>
+</div>
+</div>
+<p class="text-gray-300 italic mb-4">"The Web Development course exceeded my expectations. Within 6 months of graduating, I landed a senior developer position. The curriculum is incredibly relevant to current industry needs."</p>
+<div class="flex text-primary">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+</div>
+<div class="bg-secondary border border-gray-800 p-8 rounded-lg card-3d testimonial-card" data-delay="0.6">
+<div class="flex items-center mb-6">
+<img src="https://readdy.ai/api/search-image?query=professional%20young%20woman%20mobile%20app%20developer%20portrait%2C%20tech%20startup%20environment%2C%20confident%20programmer%20professional%20headshot%20style&width=80&height=80&seq=testimonial3&orientation=squarish" alt="Elena Petrov" class="w-16 h-16 rounded-full object-cover mr-4">
+<div>
+<h4 class="text-white font-semibold">Elena Petrov</h4>
+<p class="text-primary text-sm">Mobile App Developer at StartupHub</p>
+</div>
+</div>
+<p class="text-gray-300 italic mb-4">"The Mobile Development program gave me the confidence to build apps that are now used by thousands of people. The instructors are amazing and the lab facilities are top-notch."</p>
+<div class="flex text-primary">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="py-20 bg-primary relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full">
+<div class="absolute top-10 left-10 w-32 h-32 bg-black opacity-10 rounded-full animate-float"></div>
+<div class="absolute top-40 right-20 w-24 h-24 bg-black opacity-5 rounded-lg animate-float" style="animation-delay: 2s;"></div>
+<div class="absolute bottom-20 left-1/4 w-28 h-28 bg-black opacity-10 rounded-full animate-float" style="animation-delay: 4s;"></div>
+</div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-4xl sm:text-5xl font-bold mb-6 text-white animate-slideInUp">Ready to Transform Your <span class="text-black">Future?</span></h2>
+<p class="text-xl text-green-100 mb-12 max-w-3xl mx-auto animate-slideInUp" style="animation-delay: 0.3s;">
+Join over 5,000 successful graduates who chose ICT Institute to launch their technology careers. Your journey to success starts here.
+</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16 animate-slideInUp" style="animation-delay: 0.6s;">
+<button class="bg-black hover:bg-gray-800 text-white px-10 py-5 !rounded-button text-lg font-semibold transition-all duration-300 whitespace-nowrap transform hover:scale-105 hover:rotate-1">
+Apply Now
+</button>
+<button class="border-2 border-black text-black hover:bg-black hover:text-white px-10 py-5 !rounded-button text-lg font-semibold transition-all duration-300 whitespace-nowrap transform hover:scale-105 hover:-rotate-1">
+Schedule Visit
+</button>
+<button class="border-2 border-white text-white hover:bg-white hover:text-primary px-10 py-5 !rounded-button text-lg font-semibold transition-all duration-300 whitespace-nowrap transform hover:scale-105">
+Download Brochure
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 animate-slideInUp" style="animation-delay: 0.9s;">
+<div class="text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-white rounded-full mx-auto mb-4 icon-3d">
+<i class="ri-map-pin-line ri-2x text-primary"></i>
+</div>
+<h3 class="text-white font-semibold mb-2">Visit Us</h3>
+<p class="text-green-100">123 Technology Boulevard<br>Digital City, TC 12345</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-white rounded-full mx-auto mb-4 icon-3d">
+<i class="ri-phone-line ri-2x text-primary"></i>
+</div>
+<h3 class="text-white font-semibold mb-2">Call Us</h3>
+<p class="text-green-100">+1 (555) 123-4567<br>Mon-Fri 9AM-6PM</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-white rounded-full mx-auto mb-4 icon-3d">
+<i class="ri-mail-line ri-2x text-primary"></i>
+</div>
+<h3 class="text-white font-semibold mb-2">Email Us</h3>
+<p class="text-green-100">info@ictinstitute.edu<br>admissions@ictinstitute.edu</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+  <div class="content">
+    <div class="top">
+      <div class="logo-details">
+        <span class="logo_name">ICT Institute</span>
+      </div>
+
+      <div class="media-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="link-boxes">
+      <ul class="box">
+        <li class="link_name">Quick Links</li>
+        <li><a href="#">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <ul class="box">
+        <li class="link_name">Courses</li>
+        <li><a href="#">Graphic Design</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Programming</a></li>
+        <li><a href="#">Mobile Development</a></li>
+      </ul>
+
+      <ul class="box">
+        <li class="link_name">Address</li>
+        <li><a href="#">123 Technology Boulevard</a></li>
+        <li><a href="#">Digital City</a></li>
+        <li><a href="#">+1 (555) 123-4567</a></li>
+        <li><a href="#">info@ictinstitute.edu</a></li>
+      </ul>
+
+      <ul class="box input-box">
+        <li class="link_name">Subscribe</li>
+        <li><input type="text" placeholder="Enter your email"></li>
+        <li><input type="button" value="Subscribe"></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bottom-details">
+    <div class="bottom_text">
+      <span class="copyright_text">
+        © 2024 ICT Institute. All rights reserved
+      </span>
+      <span class="policy_terms">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+
+
+<script id="mobile-menu-toggle">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuButton = document.getElementById('mobile-menu-button');
+const mobileMenu = document.getElementById('mobile-menu');
+mobileMenuButton.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+});
+</script>
+<script id="smooth-scrolling">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+targetElement.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+});
+</script>
+<script id="scroll-animations">
+document.addEventListener('DOMContentLoaded', function() {
+const observerOptions = {
+threshold: 0.1,
+rootMargin: '0px 0px -50px 0px'
+};
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+const element = entry.target;
+if (element.classList.contains('course-card')) {
+const delay = element.dataset.delay || 0;
+setTimeout(() => {
+element.classList.add('animate-slideInUp');
+}, delay * 1000);
+}
+if (element.classList.contains('feature-card')) {
+element.classList.add('animate-slideInUp');
+}
+if (element.classList.contains('testimonial-card')) {
+const delay = element.dataset.delay || 0;
+setTimeout(() => {
+element.classList.add('animate-slideInUp');
+}, delay * 1000);
+}
+if (element.classList.contains('stat-card')) {
+animateCounter(element);
+}
+}
+});
+}, observerOptions);
+document.querySelectorAll('.course-card, .feature-card, .testimonial-card, .stat-card').forEach(el => {
+observer.observe(el);
+});
+function animateCounter(element) {
+const target = parseInt(element.dataset.target);
+const counter = element.querySelector('.counter');
+let current = 0;
+const increment = target / 100;
+const timer = setInterval(() => {
+current += increment;
+if (current >= target) {
+current = target;
+clearInterval(timer);
+}
+if (target === 95) {
+counter.textContent = Math.ceil(current) + '%';
+} else if (target >= 1000) {
+counter.textContent = Math.ceil(current) + '+';
+} else {
+counter.textContent = Math.ceil(current) + '+';
+}
+}, 20);
+}
+});
+</script>
+<script id="3d-effects">
+document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('mousemove', function(e) {
+const cards = document.querySelectorAll('.card-3d');
+cards.forEach(card => {
+const rect = card.getBoundingClientRect();
+const x = e.clientX - rect.left;
+const y = e.clientY - rect.top;
+const centerX = rect.width / 2;
+const centerY = rect.height / 2;
+const rotateX = (y - centerY) / 10;
+const rotateY = (centerX - x) / 10;
+card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(10px)`;
+});
+});
+document.querySelectorAll('.card-3d').forEach(card => {
+card.addEventListener('mouseleave', function() {
+this.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)';
+});
+});
+const parallaxElements = document.querySelectorAll('.parallax-bg');
+window.addEventListener('scroll', () => {
+const scrolled = window.pageYOffset;
+parallaxElements.forEach(element => {
+const rate = scrolled * -0.5;
+element.style.transform = `translateY(${rate}px)`;
+});
+});
+});
+</script>
+
+<script src="js/share.js"></script>
+</body></html>
